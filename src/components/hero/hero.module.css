@@ -1,0 +1,134 @@
+.hero {
+  display: grid;
+  grid-template-columns: 15fr 80fr 5fr;
+}
+.left,
+.right,
+.bar {
+  border-left: 1px grey solid;
+}
+.catg {
+  display: grid;
+  grid-template-rows: 1.6fr 1.3fr 1fr;
+}
+.catg ul li {
+  margin-bottom: 20px;
+  margin-top: 20px;
+  font-size: 18px;
+  font-weight: 600;
+  color: grey;
+  list-style: none;
+  display: flex;
+  gap: 15px;
+  cursor: pointer;
+}
+.catg ul li:hover {
+  color: red;
+}
+.left span {
+  display: flex;
+  justify-content: flex-start;
+  font-size: 14px;
+  color: grey;
+  font-weight: 650;
+}
+.catg span{
+  margin-left: 18%;
+}
+.top {
+  display: flex;
+  margin: 0px 45px;
+}
+.top span {
+  display: inline-flex;
+  align-items: center;
+  font-size: 40px;
+  color: red;
+}
+.top p {
+  color: rgb(107, 106, 106);
+  font-size: 40px;
+  font-weight: 550;
+}
+
+
+/* Right */
+.head {
+  display: flex;
+  margin: 40px;
+}
+.arrow {
+  list-style: none;
+  font-size: 1.5em;
+  color: grey;
+  margin: 0px 20px;
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  cursor: pointer;
+}
+.search{
+  display: flex;
+  align-items: center;
+  box-sizing: border-box;
+}
+.search input {
+  height: 60px;
+  width: 50vh;
+  border-radius: 50px;
+  border: 1.5px solid grey;
+  font-size: 14px;
+  padding: 30px;
+  font-weight: 800;
+}
+.other{
+  display: flex;
+  align-items: center;
+  font-size: 2.4em;
+  gap: 40px;
+  margin-left: 40%;
+  color: grey;
+  cursor: pointer;
+}
+
+.banner{
+  margin: 0px 80px;
+  display: flex;
+}
+.banner img{
+  aspect-ratio: 16/9;
+  border: 1px grey solid;
+  border-radius: 50px;
+  object-fit: cover;
+  height: 500px;
+  width: 1100px;
+  filter: blur(2px);
+}
+.banner p {
+  border: 1px solid transparent;
+  font-size: 13px;
+  position: absolute;
+  top: 170px;
+  left: 390px;
+  background-color: gray;
+  color: white;
+  padding: 8px;
+  border-radius: 30px;
+}
+.namings{
+  position: absolute;
+  top: 400px;
+  font-size: 25px;
+  color: white;
+  margin: 0px 80px;
+}
+.otherinfo h5{
+  position: absolute;
+  top: 480px;
+  left: 406px;
+  color: white;
+  background-color: gray;
+  padding: 5px;
+  border-radius: 30px;
+
+}
